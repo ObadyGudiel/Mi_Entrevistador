@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.env
+*.env
+!.env.example
+!*.env.example
+
+# Node
+node_modules/
+dist/
+.env.local
+frontend/node_modules/
+frontend/dist/
+
+# Uploads y vector store local
+backend/uploads/**/*.pdf
+backend/uploads/**/*.docx
+backend/uploads/**/*.wav
+backend/uploads/**/*.mp3
+backend/uploads/
+backend/app/vectorstore/chroma/*
+!backend/app/vectorstore/chroma/.gitkeep
+
+# Credenciales y datos locales
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Cache y archivos temporales
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.tmp
+*.temp
+
+# Sistema
+.DS_Store
+Thumbs.db
